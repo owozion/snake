@@ -13,6 +13,7 @@ statement = man + name
 print(statement)
 
 print("I am " + name)
+print("Jesus is coming Soon")
 
 # fstrings formating
 # print(f"this is my name {name}")
